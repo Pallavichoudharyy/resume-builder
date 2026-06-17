@@ -1,0 +1,448 @@
+/* ─── Resume Sheet ───────────────────────────────── */
+.resume-sheet {
+  width: 794px;
+  min-height: 1122px;
+  background: #ffffff;
+  box-shadow: 0 8px 64px rgba(0, 0, 0, 0.35);
+  border-radius: 4px;
+  overflow: hidden;
+  color: #1a1a2e;
+  font-family: 'Inter', sans-serif;
+  position: relative;
+}
+
+/* ════════════════════════════════════════════════════
+   TEMPLATE 1 — MODERN (gradient sidebar)
+════════════════════════════════════════════════════ */
+.tpl-modern {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  min-height: 1122px;
+}
+
+/* Sidebar */
+.tpl-modern .t-sidebar {
+  background: linear-gradient(160deg, #1a1040 0%, #2d1b69 50%, #0d0d2b 100%);
+  padding: 36px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  color: #e8e8f8;
+}
+
+.tpl-modern .t-photo-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.tpl-modern .t-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #7c6af7;
+  box-shadow: 0 0 24px rgba(124,106,247,0.5);
+}
+
+.tpl-modern .t-photo-placeholder {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  border: 3px solid rgba(124,106,247,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+}
+
+.tpl-modern .t-name {
+  text-align: center;
+}
+
+.tpl-modern .t-name h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+
+.tpl-modern .t-name .t-role {
+  font-size: 0.75rem;
+  color: #a99cf7;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.tpl-modern .t-section-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #7c6af7;
+  border-bottom: 1px solid rgba(124,106,247,0.3);
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+
+.tpl-modern .t-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.75rem;
+  color: #c8c4ee;
+  margin-bottom: 8px;
+  word-break: break-all;
+}
+
+.tpl-modern .t-contact-icon {
+  font-size: 0.85rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.tpl-modern .t-skill-item {
+  margin-bottom: 8px;
+}
+
+.tpl-modern .t-skill-name {
+  font-size: 0.75rem;
+  color: #e8e8f8;
+  margin-bottom: 4px;
+}
+
+.tpl-modern .t-skill-bar {
+  height: 4px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.tpl-modern .t-skill-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #7c6af7, #f06292);
+  border-radius: 99px;
+  width: 80%;
+}
+
+/* Main content */
+.tpl-modern .t-main {
+  padding: 36px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tpl-modern .t-section-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #7c6af7;
+  border-bottom: 2px solid #7c6af7;
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+}
+
+.tpl-modern .t-summary-text {
+  font-size: 0.85rem;
+  color: #3a3a5a;
+  line-height: 1.7;
+}
+
+.tpl-modern .t-entry {
+  margin-bottom: 16px;
+}
+
+.tpl-modern .t-entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 4px;
+}
+
+.tpl-modern .t-entry-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.tpl-modern .t-entry-sub {
+  font-size: 0.8rem;
+  color: #7c6af7;
+  font-weight: 600;
+}
+
+.tpl-modern .t-entry-date {
+  font-size: 0.75rem;
+  color: #888;
+  background: #f0eeff;
+  padding: 2px 10px;
+  border-radius: 99px;
+  white-space: nowrap;
+}
+
+.tpl-modern .t-entry-desc {
+  font-size: 0.8rem;
+  color: #4a4a6a;
+  line-height: 1.6;
+  margin-top: 6px;
+}
+
+.tpl-modern .t-entry-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.tpl-modern .t-tag {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 99px;
+  background: #f0eeff;
+  color: #6655cc;
+}
+
+.tpl-modern .t-cert-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: #c8c4ee;
+  margin-bottom: 8px;
+}
+
+.tpl-modern .t-cert-bullet {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #7c6af7;
+  flex-shrink: 0;
+}
+
+/* ════════════════════════════════════════════════════
+   TEMPLATE 2 — CLASSIC (clean minimal)
+════════════════════════════════════════════════════ */
+.tpl-classic {
+  padding: 48px 52px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  background: #fafafa;
+}
+
+.tpl-classic .tc-header {
+  text-align: center;
+  border-bottom: 3px double #1a1a2e;
+  padding-bottom: 20px;
+}
+
+.tpl-classic .tc-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  letter-spacing: -0.02em;
+}
+
+.tpl-classic .tc-contact-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin-top: 10px;
+}
+
+.tpl-classic .tc-contact-item {
+  font-size: 0.8rem;
+  color: #4a4a6a;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tpl-classic .tc-photo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #1a1a2e;
+  margin: 0 auto 12px;
+  display: block;
+}
+
+.tpl-classic .tc-section-title {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #1a1a2e;
+  border-bottom: 1.5px solid #1a1a2e;
+  padding-bottom: 4px;
+  margin-bottom: 14px;
+}
+
+.tpl-classic .tc-section { margin-bottom: 6px; }
+
+.tpl-classic .tc-summary {
+  font-size: 0.84rem;
+  color: #3a3a5a;
+  line-height: 1.7;
+}
+
+.tpl-classic .tc-entry {
+  margin-bottom: 14px;
+}
+
+.tpl-classic .tc-entry-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.tpl-classic .tc-entry-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.tpl-classic .tc-entry-date {
+  font-size: 0.78rem;
+  color: #666;
+  font-style: italic;
+}
+
+.tpl-classic .tc-entry-sub {
+  font-size: 0.8rem;
+  color: #444;
+  margin: 2px 0 4px;
+}
+
+.tpl-classic .tc-entry-desc {
+  font-size: 0.8rem;
+  color: #4a4a6a;
+  line-height: 1.6;
+}
+
+.tpl-classic .tc-skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tpl-classic .tc-skill {
+  font-size: 0.78rem;
+  padding: 3px 12px;
+  border: 1px solid #1a1a2e;
+  border-radius: 99px;
+  color: #1a1a2e;
+  font-weight: 500;
+}
+
+.tpl-classic .tc-cert-item {
+  font-size: 0.82rem;
+  color: #3a3a5a;
+  padding: 4px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.tpl-classic .tc-entry-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.tpl-classic .tc-tag {
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  background: #e8e8f0;
+  color: #333;
+  border-radius: 4px;
+}
+
+/* ─── Empty Placeholder ──────────────────────────── */
+.resume-empty-hint {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 32px;
+  gap: 12px;
+  text-align: center;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+/* CORPORATE TEMPLATE */
+
+.tpl-corporate {
+  padding: 40px;
+  background: white;
+}
+
+.corp-header {
+  border-bottom: 4px solid #1e40af;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.corp-header h1 {
+  color: #1e40af;
+  font-size: 2rem;
+}
+
+.corp-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  color: #444;
+}
+
+.tpl-corporate h2 {
+  color: #1e40af;
+  border-bottom: 1px solid #dbeafe;
+  padding-bottom: 5px;
+  margin: 20px 0 10px;
+}
+
+.corp-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.corp-skills span {
+  border: 1px solid #1e40af;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+/* MINIMAL TEMPLATE */
+
+.tpl-minimal {
+  padding: 50px;
+  background: white;
+  color: black;
+}
+
+.min-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.min-header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.tpl-minimal h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  border-bottom: 1px solid #000;
+  padding-bottom: 5px;
+  margin: 20px 0 10px;
+}
